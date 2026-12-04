@@ -1,0 +1,14 @@
+*.tfvars
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfplan
+# Terraform local plans and backups
+tfplan
+terraform/tfplan
+terraform/terraform-state-backup*.json
+terraform/*plan*.txt
+terraform/*review*.txt
+terraform/*final*.txt
+
+**/terraform-state-backup*.json
